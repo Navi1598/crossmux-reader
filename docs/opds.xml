@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/"
+      xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>urn:crossmux-reader:catalog</id>
+<title>Daily Articles</title>
+<updated>2026-12-06T21:49:42Z</updated>
+<author><name>CrossMux Reader</name></author>
+<link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+  <title>Daily Articles · Sun Dec 6</title>
+  <id>urn:crossmux-reader:2026-12-06</id>
+  <updated>2026-12-06T21:49:42Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: Science research uses billions of taxpayer dollars – a program evaluator explains how they ensure this funding benefits the public | Politics: E-scooters may soon be legal in Pennsylvania – Pittsburgh’s intersections aren’t ready | Nature &amp; Environment: Some Pittsburgh families keep heating bills low by living in the cold – and energy aid may miss them</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-06.epub" type="application/epub+zip"/>
+</entry>
+</feed>
