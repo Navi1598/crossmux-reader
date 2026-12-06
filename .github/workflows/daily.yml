@@ -1,0 +1,53 @@
+name: Build daily EPUB
+
+on:
+  schedule:
+    # Two times as a backup: GitHub sometimes skips or delays scheduled runs.
+    # The second run only fills the issue if the first one didn't happen.
+    - cron: "41 10 * * *"   # 5:41 AM Eastern (winter)
+    - cron: "17 12 * * *"   # 7:17 AM Eastern (winter)
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild today's issue even if it already exists (picks new articles)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crossmux-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build issue
+        run: python build.py
+        env:
+          FORCE: ${{ inputs.force && '1' || '0' }}
+
+      - name: Commit and push
+        run: |
+          git config user.name "crossmux-reader-bot"
+          git config user.email "crossmux-reader-bot@users.noreply.github.com"
+          git add docs
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Daily issue $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push
+          fi
