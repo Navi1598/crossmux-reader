@@ -159,8 +159,14 @@ def clean_paragraphs(text: str) -> list[str]:
 
 
 
+def matches(text: str, words: list[str]) -> bool:
+    """Whole-word match, so "charging" doesn't hit "discharging" and "drone" not "drones"-only typos."""
+    return any(re.search(r"\b" + re.escape(w) + r"\b", text) for w in words)
+
+
 def candidates_for(topic: dict, max_age_days: int, shown: set[str]) -> list[dict]:
     keywords = [k.lower() for k in topic.get("keywords", []) or []]
+    exclude = [k.lower() for k in topic.get("exclude_keywords", []) or []]
     cutoff = time.time() - max_age_days * 86400
     out, seen_links = [], set()
     for feed_url in topic["feeds"]:
@@ -178,10 +184,11 @@ def candidates_for(topic: dict, max_age_days: int, shown: set[str]) -> list[dict
             ts = entry_time(e)
             if ts and ts < cutoff:
                 continue
-            if keywords:
-                hay = f"{e.get('title', '')} {entry_summary(e)}".lower()
-                if not any(k in hay for k in keywords):
-                    continue
+            hay = f"{e.get('title', '')} {entry_summary(e)}".lower()
+            if keywords and not matches(hay, keywords):
+                continue
+            if exclude and matches(hay, exclude):
+                continue
             seen_links.add(link)
             out.append({"entry": e, "link": link, "ts": ts, "source": source})
     out.sort(key=lambda c: c["ts"], reverse=True)
@@ -434,6 +441,13 @@ def main() -> int:
         write_opds(cfg, existing)
         write_index(cfg, existing)
         return 0
+
+    # Articles that match a keyword topic (e.g. Batteries) are kept for that topic:
+    # the general topics (Technology, Nature...) skip them, so nothing doubles up.
+    claimed = [k for t in cfg["topics"] for k in (t.get("keywords") or [])]
+    for t in cfg["topics"]:
+        if not t.get("keywords") and cfg.get("keep_topics_separate", True):
+            t["exclude_keywords"] = list(t.get("exclude_keywords") or []) + claimed
 
     arts, used = [], set()
     for topic in cfg["topics"]:
