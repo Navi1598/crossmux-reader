@@ -11,6 +11,8 @@ max_age_days: 4                     # only articles from the last N days
 max_words: 0                        # 0 = any length; e.g. 1500 to skip long reads
 keep_issues: 14                     # how many past issues stay in the catalog
 timezone_offset_hours: -5           # used for the date on each issue (Eastern)
+keep_topics_separate: true          # general topics skip articles that match another
+                                    # topic's keywords (battery stories stay in Batteries)
 
 # Font size, margins and line spacing are set on the reader itself.
 
@@ -18,6 +20,9 @@ topics:
   - name: Technology
     feeds:
       - https://theconversation.com/us/technology/articles.atom
+    # Optional: extra words this topic should skip, on top of the battery words
+    # exclude_keywords:
+    #   - crypto
 
   - name: Politics
     feeds:
