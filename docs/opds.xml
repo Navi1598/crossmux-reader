@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-08T01:56:35Z</updated>
+<updated>2026-12-08T22:05:16Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Tue Dec 8</title>
+  <id>urn:crossmux-reader:2026-12-08</id>
+  <updated>2026-12-08T22:05:16Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why | Politics: Where do your political donations go? Increasingly, to asking for more donations | Nature &amp; Environment: Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-08.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Mon Dec 7</title>
   <id>urn:crossmux-reader:2026-12-07</id>
   <updated>2026-12-08T00:03:39Z</updated>
