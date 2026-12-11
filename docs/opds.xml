@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-11T03:53:11Z</updated>
+<updated>2026-12-11T05:50:09Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Fri Dec 11</title>
+  <id>urn:crossmux-reader:2026-12-11</id>
+  <updated>2026-12-11T05:50:09Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation | Politics: Why ‘I voted’ stickers cover a Minneapolis memorial | Nature &amp; Environment: Save energy – and money – this winter with these simple, inexpensive tips</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-11.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Thu Dec 10</title>
   <id>urn:crossmux-reader:2026-12-10</id>
   <updated>2026-12-11T03:53:11Z</updated>
