@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-14T03:45:28Z</updated>
+<updated>2026-12-15T07:58:18Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Tue Dec 15</title>
+  <id>urn:crossmux-reader:2026-12-15</id>
+  <updated>2026-12-15T07:58:18Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: How a 1988 videocassette law became the Supreme Court’s new weapon against online tracking | Politics: The Gordie Howe International Bridge is reshaping the flow of trade and travel between the US and Canada – the first 4 months of data | Nature &amp; Environment: My smoke alarm expired like a carton of milk – your holiday gadgets don’t have to</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-15.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Sun Dec 13</title>
   <id>urn:crossmux-reader:2026-12-13</id>
   <updated>2026-12-14T02:12:21Z</updated>
