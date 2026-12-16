@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-16T04:52:04Z</updated>
+<updated>2026-12-16T05:54:44Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Wed Dec 16</title>
+  <id>urn:crossmux-reader:2026-12-16</id>
+  <updated>2026-12-16T05:54:44Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain | Politics: ‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas | Nature &amp; Environment: King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-16.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Tue Dec 15</title>
   <id>urn:crossmux-reader:2026-12-15</id>
   <updated>2026-12-15T07:58:18Z</updated>
