@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-16T21:00:17Z</updated>
+<updated>2026-12-17T16:56:58Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Thu Dec 17</title>
+  <id>urn:crossmux-reader:2026-12-17</id>
+  <updated>2026-12-17T16:56:58Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: ‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first | Politics: Why the Supreme Court may have declined a Ten Commandments appeal | Nature &amp; Environment: Will a snow drought Grinch steal your white Christmas? | Batteries (EV &amp; Drones): Tech and data centers’ insatiable need for critical minerals mining is fueling river pollution around the world</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-17.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Wed Dec 16</title>
   <id>urn:crossmux-reader:2026-12-16</id>
   <updated>2026-12-16T05:54:44Z</updated>
