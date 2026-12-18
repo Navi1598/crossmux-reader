@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-17T17:54:29Z</updated>
+<updated>2026-12-18T16:29:58Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Fri Dec 18</title>
+  <id>urn:crossmux-reader:2026-12-18</id>
+  <updated>2026-12-18T16:29:58Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: 2026 was a landmark year for NASA’s return to the Moon – 5 essential reads on why | Politics: The Republican Party is becoming more of a men’s club | Nature &amp; Environment: How wildland managers in US and Europe are adapting to a changing climate | Batteries (EV &amp; Drones): After Iran war began, Americans sought transportation options less dependent on costly gas</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-18.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Thu Dec 17</title>
   <id>urn:crossmux-reader:2026-12-17</id>
   <updated>2026-12-17T16:56:58Z</updated>
