@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-22T19:16:05Z</updated>
+<updated>2026-12-23T17:35:25Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Wed Dec 23</title>
+  <id>urn:crossmux-reader:2026-12-23</id>
+  <updated>2026-12-23T17:35:25Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Politics: Is the UN still fit for purpose, and how do we fix it?</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-23.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Tue Dec 22</title>
   <id>urn:crossmux-reader:2026-12-22</id>
   <updated>2026-12-22T17:41:18Z</updated>
@@ -111,13 +119,5 @@
   <dc:language>en</dc:language>
   <summary>Technology: AI helped find a weakness in internet security – what it means for your digital privacy | Politics: Army’s emergency detonation of aging toxic munitions in Iowa highlights hazards at dozens of other similar sites across the US | Nature &amp; Environment: Measuring seafood waste not by dollars but by nutrients could encourage more sustainable food systems</summary>
   <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-09.epub" type="application/epub+zip"/>
-</entry><entry>
-  <title>Daily Articles · Tue Dec 8</title>
-  <id>urn:crossmux-reader:2026-12-08</id>
-  <updated>2026-12-08T22:05:16Z</updated>
-  <author><name>CrossMux Reader</name></author>
-  <dc:language>en</dc:language>
-  <summary>Technology: Science Nobel Prize laureates tend to come from a handful of countries – how the nomination process works may be partly why | Politics: Where do your political donations go? Increasingly, to asking for more donations | Nature &amp; Environment: Arctic saw record greening, worsening ocean acidification in 2026, including first extensively corrosive ocean basin</summary>
-  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-08.epub" type="application/epub+zip"/>
 </entry>
 </feed>
