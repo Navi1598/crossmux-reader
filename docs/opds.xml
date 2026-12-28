@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-27T18:01:35Z</updated>
+<updated>2026-12-28T21:10:10Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Mon Dec 28</title>
+  <id>urn:crossmux-reader:2026-12-28</id>
+  <updated>2026-12-28T21:10:10Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: In 2027, space agencies are preparing for space exploration that prioritizes people | Politics: US attack on Cuba follows decades of hostility — and months of escalation</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-28.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Wed Dec 23</title>
   <id>urn:crossmux-reader:2026-12-23</id>
   <updated>2026-12-23T17:35:25Z</updated>
@@ -111,13 +119,5 @@
   <dc:language>en</dc:language>
   <summary>Technology: Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior | Politics: Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us? | Nature &amp; Environment: El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers</summary>
   <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-10.epub" type="application/epub+zip"/>
-</entry><entry>
-  <title>Daily Articles · Wed Dec 9</title>
-  <id>urn:crossmux-reader:2026-12-09</id>
-  <updated>2026-12-10T01:07:45Z</updated>
-  <author><name>CrossMux Reader</name></author>
-  <dc:language>en</dc:language>
-  <summary>Technology: AI helped find a weakness in internet security – what it means for your digital privacy | Politics: Army’s emergency detonation of aging toxic munitions in Iowa highlights hazards at dozens of other similar sites across the US | Nature &amp; Environment: Measuring seafood waste not by dollars but by nutrients could encourage more sustainable food systems</summary>
-  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-09.epub" type="application/epub+zip"/>
 </entry>
 </feed>
