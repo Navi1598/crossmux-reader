@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-28T22:22:38Z</updated>
+<updated>2026-12-29T18:18:34Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Tue Dec 29</title>
+  <id>urn:crossmux-reader:2026-12-29</id>
+  <updated>2026-12-29T18:18:34Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes | Politics: Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-29.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Mon Dec 28</title>
   <id>urn:crossmux-reader:2026-12-28</id>
   <updated>2026-12-28T21:10:10Z</updated>
@@ -111,13 +119,5 @@
   <dc:language>en</dc:language>
   <summary>Technology: What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation | Politics: Why ‘I voted’ stickers cover a Minneapolis memorial | Nature &amp; Environment: Save energy – and money – this winter with these simple, inexpensive tips</summary>
   <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-11.epub" type="application/epub+zip"/>
-</entry><entry>
-  <title>Daily Articles · Thu Dec 10</title>
-  <id>urn:crossmux-reader:2026-12-10</id>
-  <updated>2026-12-11T03:53:11Z</updated>
-  <author><name>CrossMux Reader</name></author>
-  <dc:language>en</dc:language>
-  <summary>Technology: Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior | Politics: Supreme Court considers the AR-15 ban and the purposes of the 2nd Amendment – what do the oral arguments tell us? | Nature &amp; Environment: El Niño’s heavy, wet snow can trigger dangerous avalanches – a snow scientist explains why, with safety tips for skiers</summary>
-  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-10.epub" type="application/epub+zip"/>
 </entry>
 </feed>
