@@ -3,11 +3,19 @@
       xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:crossmux-reader:catalog</id>
 <title>Daily Articles</title>
-<updated>2026-12-29T19:54:20Z</updated>
+<updated>2026-12-30T22:31:18Z</updated>
 <author><name>CrossMux Reader</name></author>
 <link rel="self" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://navi1598.github.io/crossmux-reader/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+  <title>Daily Articles · Wed Dec 30</title>
+  <id>urn:crossmux-reader:2026-12-30</id>
+  <updated>2026-12-30T22:31:18Z</updated>
+  <author><name>CrossMux Reader</name></author>
+  <dc:language>en</dc:language>
+  <summary>Technology: Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid | Politics: The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war</summary>
+  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-30.epub" type="application/epub+zip"/>
+</entry><entry>
   <title>Daily Articles · Tue Dec 29</title>
   <id>urn:crossmux-reader:2026-12-29</id>
   <updated>2026-12-29T18:18:34Z</updated>
@@ -111,13 +119,5 @@
   <dc:language>en</dc:language>
   <summary>Technology: Why your holiday memories keep changing – and how misremembering together can be a gift | Politics: Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire | Nature &amp; Environment: American car buyers like EVs, but shifting government policies and corporate plans mean there aren’t enough to know how many would sell</summary>
   <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-12.epub" type="application/epub+zip"/>
-</entry><entry>
-  <title>Daily Articles · Fri Dec 11</title>
-  <id>urn:crossmux-reader:2026-12-11</id>
-  <updated>2026-12-11T05:50:09Z</updated>
-  <author><name>CrossMux Reader</name></author>
-  <dc:language>en</dc:language>
-  <summary>Technology: What listening to Taylor Swift’s music can teach us about how to avoid cancer misinformation | Politics: Why ‘I voted’ stickers cover a Minneapolis memorial | Nature &amp; Environment: Save energy – and money – this winter with these simple, inexpensive tips</summary>
-  <link rel="http://opds-spec.org/acquisition" href="https://navi1598.github.io/crossmux-reader/issues/daily-2026-12-11.epub" type="application/epub+zip"/>
 </entry>
 </feed>
